@@ -1,0 +1,36 @@
+{
+  "name": "longbox",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "catalog": "tsx scripts/build-catalog.ts",
+    "dev": "npm run catalog && vite",
+    "build": "npm run catalog && tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check": "npm run catalog && tsc -b && vitest run"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

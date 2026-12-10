@@ -1,0 +1,8 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: The Infinity Gauntlet
+start_year: 1991
+end_year: 1991
+characters: [Thanos, Adam Warlock, Avengers]
+events: [Infinity Gauntlet]
+issues:
+  - 1-6

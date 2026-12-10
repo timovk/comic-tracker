@@ -1,0 +1,8 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: Daredevil
+volume: 6
+start_year: 2019
+end_year: 2021
+characters: [Daredevil]
+issues:
+  - 1-36

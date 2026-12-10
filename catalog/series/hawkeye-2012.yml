@@ -1,0 +1,9 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: Hawkeye
+volume: 4
+start_year: 2012
+end_year: 2015
+characters: [Hawkeye, Kate Bishop]
+issues:
+  - 1-22
+  - Annual 1

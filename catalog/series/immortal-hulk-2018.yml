@@ -1,0 +1,7 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: Immortal Hulk
+start_year: 2018
+end_year: 2021
+characters: [Hulk]
+issues:
+  - 1-50

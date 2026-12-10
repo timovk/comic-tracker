@@ -1,0 +1,13 @@
+# Copy this file, rename the copy (e.g. hawkeye-2012.yml) and fill it in.
+# Files whose names start with "_" are ignored by the app.
+# Full guide: ADDING-COMICS.md in the repository root.
+
+title: Series Title            # required
+start_year: 2024               # required: year issue #1 came out
+end_year: 2025                 # leave this line out if the series is still running
+volume: 1                      # optional
+characters: [Spider-Man]       # optional: used for filters and trophies
+events: []                     # optional: e.g. [Secret Wars]
+issues:                        # required
+  - 1-12                       # a range adds #1 to #12
+  - Annual 1                   # any other single issue

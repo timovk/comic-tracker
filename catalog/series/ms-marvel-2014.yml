@@ -1,0 +1,8 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: Ms. Marvel
+volume: 3
+start_year: 2014
+end_year: 2015
+characters: [Ms. Marvel]
+issues:
+  - 1-19

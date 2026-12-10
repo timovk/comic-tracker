@@ -1,0 +1,8 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: Civil War
+start_year: 2006
+end_year: 2007
+characters: [Iron Man, Captain America, Spider-Man]
+events: [Civil War]
+issues:
+  - 1-7

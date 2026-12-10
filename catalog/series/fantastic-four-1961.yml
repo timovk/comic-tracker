@@ -1,0 +1,8 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: Fantastic Four
+volume: 1
+start_year: 1961
+end_year: 1996
+characters: [Fantastic Four]
+issues:
+  - 1-416

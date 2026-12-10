@@ -1,0 +1,8 @@
+# Starter example: confirm it is on the Marvel Comics app, or delete this file.
+title: House of X
+start_year: 2019
+end_year: 2019
+characters: [X-Men]
+events: [House of X / Powers of X]
+issues:
+  - 1-6
